@@ -1,0 +1,87 @@
+/* Starting with a level comment at the top as instructed */
+
+body {
+    width: 100%;
+    background-color: #fccc3c;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+h1 {
+    font-size: 1.8em;
+    font-family: "Lucida Sans", Geneva, Verdana, sans-serif;
+}
+
+h2 {
+    font-size: 1.75em;
+}
+
+h3 {
+    font-size: 1.5em;
+}
+
+header {
+    padding: 0 10px;
+}
+
+header section strong {
+    font-family: "Lucida Sans", Geneva, Verdana, sans-serif;
+}
+
+header section {
+    margin: 10px 0;
+}
+
+nav {
+    background-color: #2c2a77;
+}
+
+nav ul li a {
+    color: #fccc3c;
+    text-align: center;
+    padding: 3em 0;
+    font-size: 1.8em;
+}
+
+section:nth-of-type(2) h1, section:nth-of-type(2) section {
+    padding: 10px;
+}
+
+section:nth-of-type(2) p {
+    line-height: 1.7em;
+}
+
+section.products article img {
+    width: 60%;
+}
+
+section.products article img {
+    height: auto;
+}
+
+aside {
+    border-color: orange;
+}
+
+aside img {
+    width: 60%;
+}
+
+aside img {
+    height: auto;
+}
+
+aside + section h1, aside + section h2, aside + section h3, aside + section p {
+    padding: 10px;
+}
+
+aside + section h2 {
+    font-weight: bold;
+}
+
+aside + section h3 {
+    font-style: italic;
+}
+
+aside + section p {
+    line-height: 1.7em;
+}
