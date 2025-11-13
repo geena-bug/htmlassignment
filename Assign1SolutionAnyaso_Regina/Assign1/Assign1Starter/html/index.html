@@ -3,11 +3,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Welcome to Derrick & Bryce's Musical Emporium - Your premier destination for guitars and amplifiers">
-    <meta name="keywords" content="guitars, amplifiers, Gibson, Fender, Marshall, Mesa Boogie, music store">
+    <meta name="description" content="D & B Music - Your one-stop destination for all things music. Explore our collection of instruments, accessories, and more.">
+    <meta name="keywords" content="music, instruments, accessories, D & B Music">
     <title>D & B Music</title>
-    <link rel="stylesheet" href="../styles/reset.css">
     <link rel="stylesheet" href="../styles/layout.css">
+    <link rel="stylesheet" href="../styles/reset.css">
     <link rel="stylesheet" href="../styles/styles.css">
 </head>
 <body>
@@ -16,7 +16,7 @@
         <img src="../images/logo.jpg" alt="Derrick & Bryce Music Logo">
         <strong>Derrick & Bryce's</strong><br>
         <strong>Musical Emporium</strong>
-        <img id="decoration" src="../images/header_guitar.png" alt="guitar">
+        <img src="../images/header_guitar.png" alt="guitar" id="decoration">
     </section>
     <nav>
         <ul>
@@ -27,59 +27,102 @@
     </nav>
 </header>
 
-<section class="top level">
+<section class="product-listing">
     <h1>Guitars</h1>
     <section class="products">
-        <article>
-            <h1>Guitars</h1>
-            <h1>Combo Amplifiers</h1>
-            <h1>Head Amplifiers</h1>
-        </article>
+        <a href="../views/products/product_lp.html">
+            <article>
+                <img src="../images/gibsonLP_small.jpg" alt="Gibson">
+                <h1>Gibson</h1>
+                <h3>Limited Edition Les Paul 60s Standard - Transparent Wine Red</h3>
+                <h3>Price: $3,000.00</h3>
+            </article>
+        </a>
+        <a href="../views/products/product_sg.html">
+            <article>
+                <img src="../images/gibsonSG_small.jpg" alt="Gibson">
+                <h1>Gibson</h1>
+                <h3>SG Standard Electric Guitar - Heritage Cherry</h3>
+                <h3>Price: $3,500.00</h3>
+            </article>
+        </a>
+        <a href="../views/products/product_tele.html">
+            <article>
+                <img src="../images/tele_small.jpg" alt="Fender">
+                <h1>Fender</h1>
+                <h3>American Professional II Telecaster</h3>
+                <h3>Price: $4,000.00</h3>
+            </article>
+        </a>
+        <a href="../views/products/product_rg.html">
+            <article>
+                <img src="../images/ibanez_small.jpg" alt="Ibanez">
+                <h1>Ibanez</h1>
+                <h3>RG450DXB Electric Guitar - White</h3>
+                <h3>Price: $2,500.00</h3>
+            </article>
+        </a>
     </section>
-</section>
 
-<section class="product-listing">
-    <h1 class="top level">Guitars</h1>
+    <h1>Combo Amplifiers</h1>
     <section class="products">
-        <article>
-            <img src="../images/gibsonLP_small.jpg" alt="Gibson Limited Edition Les Paul 60s Standard">
-            <h3>Gibson</h3>
-            <h2>Limited Edition Les Paul 60s Standard</h2>
-            <h3>Price: $3,499.00</h3>
-        </article>
+        <a href="../views/products/product_strat.html">
+            <article>
+                <img src="../images/fender_small.jpg" alt="Fender">
+                <h1>Fender</h1>
+                <h3>American Vintage II 1957 Stratocaster, Maple Fingerboard - 2-Colour Sunburst</h3>
+                <h3>Price: $2,000.00</h3>
+            </article>
+        </a>
+        <a href="../views/products/product_fender.html">
+            <article>
+                <img src="../images/fender_small.jpg" alt="Fender">
+                <h1>Fender</h1>
+                <h3>ToneMaster Deluxe Reverb Combo Amplifier</h3>
+                <h3>Price: $20,000.00</h3>
+            </article>
+        </a>
+        <a href="../views/products/product_jcm.html">
+            <article>
+                <img src="../images/marshall_small.jpg" alt="Marshall">
+                <h1>Marshall</h1>
+                <h3>MG Gold Series 50W Combo w/ Digital FX</h3>
+                <h3>Price: $6,000.00</h3>
+            </article>
+        </a>
+        <a href="../views/products/product_vox.html">
+            <article>
+                <img src="../images/vox_small.jpg" alt="Vox">
+                <h1>Vox</h1>
+                <h3>AC15C1 - 15 Watt 1x12 Tube Combo</h3>
+                <h3>Price: $5,000.00</h3>
+            </article>
+        </a>
+    </section>
 
-        <article>
-            <img src="../images/gibsonSG_small.jpg" alt="Gibson SG Standard">
-            <h3>Gibson</h3>
-            <h2>Limited Edition SG Standard</h2>
-            <h3>Price: $2,499.00</h3>
-        </article>
-
-        <article>
-            <img src="../images/fender_small.jpg" alt="Fender American Vintage II 1957 Stratocaster">
-            <h3>Fender</h3>
-            <h2>American Vintage II 1957 Stratocaster</h2>
-            <h3>Price: $3,199.00</h3>
-        </article>
-
-        <article>
-            <img src="../images/tele_small.jpg" alt="Fender American Professional II Telecaster">
-            <h3>Fender</h3>
-            <h2>The American Professional II Telecaster</h2>
-            <h3>Price: $2,199.00</h3>
-        </article>
-
-        <article>
-            <img src="../images/ibanez_small.jpg" alt="Ibanez RG">
-            <h3>Ibanez</h3>
-            <h2>Ibanez RG</h2>
-            <h3>Price: $899.00</h3>
-        </article>
+    <h1>Head Amplifiers</h1>
+    <section class="products">
+        <a href="../views/products/product_jcm.html">
+            <article>
+                <img src="../images/marshall_head_small.jpg" alt="Marshall">
+                <h1>Marshall</h1>
+                <h3>JCM900 4100 100-Watt Guitar Head</h3>
+                <h3>Price: $2,000.00</h3>
+            </article>
+        </a>
+        <a href="../views/products/product_mesa.html">
+            <article>
+                <img src="../images/mesa_head_small.jpg" alt="Mesa Boogie">
+                <h1>Mesa Boogie</h1>
+                <h3>Rectifier Badlander 50W Head</h3>
+                <h3>Price: $1,500.00</h3>
+            </article>
+        </a>
     </section>
 </section>
 
 <footer>
-    <p>© 2025 D & B Music. All rights reserved.</p>
+    <p>&copy; 2025 D & B Music. All rights reserved.</p>
 </footer>
 </body>
 </html>

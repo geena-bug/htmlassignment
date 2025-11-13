@@ -1,0 +1,46 @@
+@charset "utf-8";
+/*
+   New Perspectives on HTML5 and CSS3, 7th Edition
+   Tutorial 5
+   Case Problem 1
+   
+   Author:   Regina Anyaso
+   Date:  11-11-25
+   
+   Filename: gp_print.css
+
+   This file contains the printer styles used with the sample
+   comic book pages from Golden Pulps.
+
+*/
+/* Hidden Objects: hide nav, footer, and article in print */
+nav, footer, article {
+    display: none !important;
+}
+section#sheet {
+    width: 6in;
+    margin: 0 auto;
+    page-break-after: always;
+    -webkit-page-break-after: always;
+}
+img.panel.size1 { width: 5in; height: auto; }
+img.panel.size2 { width: 3in; height: auto; }
+img.panel.size3 { width: 2in; height: auto; }
+img.panel.size4 { width: 1.5in; height: auto; }
+
+/* Comic Book Sheet Styles */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+
+
+
+
+	
+
+
+
+
+
