@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!--
+  Filename: finalreview_completed.html
+  Author:   CST program
+  Purpose:  Review for final exam
+  -->
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+   <title>Final Exam Review</title>
+   <link rel="stylesheet" href="styles_completed/finalreview_completed.css">
+</head>
+<body>
+  <div>
+    <h1>Something to Amuse you</h1>
+  </div>
+
+  <video controls>
+    <source src="media/big_buck_bunny.mp4" type="video/mp4">
+    <source src="media/big_buck_bunny.webm" type="video/webm">
+   <track src="media/cp_captions2.vtt" kind="captions" srclang="en" label="Movie Captions">
+    <p><b>Upgrade to HTML5!</b></p>
+  </video>
+
+  <form action="aformprocessor.html" method="GET">
+    <fieldset>
+      <legend>Vehicle Crash Report</legend>
+
+      <div>
+        <button type="submit">Submit Report</button>
+      </div>
+
+      <div class="formRow">
+        <label for="makeBox">Make</label>
+        <input type="text" id="makeBox" name="make" list="makeSuggestions" required>
+        <datalist id="makeSuggestions">
+          <option value="Dodge">
+          <option value="Hyundai">
+          <option value="Honda">
+        </datalist>
+      </div>
+
+      <div class="formRow">
+        <label for="modelBox">Model</label>
+        <input type="text" id="modelBox" name="model" placeholder="Enter your model" required>
+      </div>
+
+      <div class="formRow">
+        <label for="yearBox">Year</label>
+        <input type="number" id="yearBox" name="year" min="1900" max="2020" step="1" value="2019" pattern="^\d{4}$" required>
+      </div>
+
+      <div class="formRow">
+        <label for="dateBox">Collision Date</label>
+        <input type="date" id="dateBox" name="date" required>
+      </div>
+
+      <div class="formRow">
+        <label for="timeBox">Time of Day</label>
+        <select id="timeBox" name="time" required>
+          <option value="">Select a Time</option>
+         <option value="morning">Morning</option>
+         <option value="afternoon">Afternoon</option>
+         <option value="evening">Evening</option>
+         <option value="night">Night</option>
+        </select>
+      </div>
+
+      <fieldset>
+        <legend>Fault</legend>
+        <div class="formRow">
+          <input type="radio" id="optMine" name="fault" value="m" required>
+          <label for="optMine">Mine</label><br>
+        </div>
+        <div class="formRow">
+          <input type="radio" id="optTheirs" name="fault" value="t" required>
+          <label for="optTheirs">Theirs</label>
+        </div>
+        <div class="formRow">
+          <input type="radio" id="optBoth" name="fault" value="b" required>
+          <label for="optBoth">Both</label>
+        </div>
+      </fieldset>
+
+      <div class="formRow">
+        <label for="detailsBox">Details</label>
+        <textarea id="detailsBox" name="details" maxlength="4000" required></textarea>
+      </div>
+
+      <div class="formRow">
+        <input type="checkbox" id="acceptBox" name="accepted" checked required>
+        <label for="acceptBox">I Accept SGI’s Authority</label>
+      </div>
+    </fieldset>
+  </form>
+  <script src="revised_formsubmit.js"></script>
+</body>
